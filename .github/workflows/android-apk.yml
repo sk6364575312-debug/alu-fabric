@@ -1,0 +1,7 @@
+echo "# alu-fabric" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/sk6364575312-debug/alu-fabric.git
+git push -u origin main
